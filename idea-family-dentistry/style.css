@@ -1,0 +1,115 @@
+:root{--ink:#153f39;--muted:#4f655f;--line:#cbd8ce;--paper:#fbfbf6;--mint:#e3f0e7;--lime:#e4edba;color:var(--ink);font-family:"DM Sans","Segoe UI",Arial,sans-serif;background:var(--paper);font-size:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0}
+.defs{position:absolute}
+a{color:inherit;text-decoration:none}
+.icon{width:1.35rem;height:1.35rem;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button{font:inherit;color:inherit}
+.skip{position:absolute;z-index:10;left:.5rem;top:-4rem;background:white;padding:.6rem}
+.skip:focus{top:0}
+:focus-visible{outline:3px solid #b97228;outline-offset:4px}
+header,footer,.section,.hero,.contact{max-width:1440px;margin-inline:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:1.4rem clamp(1.25rem,5.4vw,6rem)}
+.brand,.brand>span{display:flex;align-items:center}
+.brand{gap:.5rem}
+.brand>.icon{width:2.65rem;height:2.65rem;stroke-width:1.15}
+.brand b{font-size:2.6rem;letter-spacing:-.095em;line-height:1;font-weight:650}
+.brand b span{color:#789e7f}
+.brand small{border-left:1px solid var(--line);padding-left:.7rem;margin-left:.8rem;line-height:1.25;font-size:.78rem;font-weight:550}
+nav,.actions,.btn,.eyebrow,.photo-label{display:flex;align-items:center}
+nav{gap:clamp(1rem,2.4vw,2.5rem);font-weight:500}
+nav a:hover,.textlink:hover{color:#447b5c}
+.btn{gap:.65rem;justify-content:center;background:var(--ink);color:white;border-radius:100px;padding:.92rem 1.4rem;font-weight:550;width:fit-content;transition:background .25s,transform .25s}
+.btn:hover{background:#315f4b;transform:translateY(-2px)}
+.btn .icon{width:1.1rem;height:1.1rem}
+.menu{display:none}
+.hero{width:calc(100% - clamp(2rem,5vw,5rem));position:relative;border-radius:2rem;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:var(--mint);isolation:isolate}
+.hero-copy{padding:clamp(2.8rem,4.7vw,5.2rem) clamp(1.5rem,4.3vw,4.8rem);align-self:center}
+.eyebrow{gap:.45rem;text-transform:uppercase;letter-spacing:.15em;font-size:.76rem;font-weight:700;margin:0 0 1.3rem}
+.eyebrow .icon{width:1rem;height:1rem}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-weight:480;letter-spacing:-.068em;line-height:1.01}
+h1{font-size:clamp(3.8rem,6.1vw,6.85rem);margin-bottom:1.3rem}
+em{font-family:"Baskervville",Georgia,serif;font-weight:400;letter-spacing:-.065em;color:#48775c}
+h2{font-size:clamp(2.65rem,4.3vw,4.65rem);margin:0}
+.intro,.title-row>p,.card p,.practice p:not(.eyebrow),.faq p{color:var(--muted);line-height:1.65}
+.intro{font-size:1.06rem;max-width:28rem}
+.actions{gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.textlink{font-weight:550;text-decoration:underline;text-underline-offset:.35rem;text-decoration-thickness:1px}
+.hero-art{position:relative;margin:1rem 1rem 1rem 0;min-height:28rem;background:#bbd0c1;border-radius:10rem 1.3rem 1.3rem 1.3rem}
+.hero-art>img,.practice-img>img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;border-radius:inherit}
+.seal{width:5.5rem;height:5.5rem;background:var(--lime);border:5px solid var(--mint);border-radius:50%;display:grid;place-items:center;position:absolute;bottom:3.6rem;left:-2.65rem;transform:rotate(-9deg)}
+#motion{width:72%;height:72%;display:grid;place-items:center}
+#motion .icon{width:80%;height:80%}
+.photo-label{position:absolute;bottom:1.25rem;right:1.25rem;border-radius:2rem;gap:.35rem;color:var(--ink);background:#fbfcf3f2;padding:.55rem .85rem;font-size:.83rem}
+.photo-label .icon{width:1rem;height:1rem}
+.section{padding:clamp(3.6rem,6vw,6rem) clamp(1.5rem,6vw,6.5rem)}
+.title-row,.practice,.patients,.contact{display:grid;align-items:center;gap:clamp(2rem,5vw,5rem)}
+.title-row{grid-template-columns:1.65fr 1fr;align-items:end}
+.title-row>p{max-width:25rem;margin:0}
+.title-row .eyebrow{margin-bottom:.8rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
+.card{border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.4rem,2.8vw,3rem)}
+.card:nth-child(2){background:#edf2e4}
+.card>.icon{width:3rem;height:3rem;stroke-width:1.05;margin-bottom:1.6rem}
+.card:hover .icon,.card:focus-within .icon{animation:lift .65s ease}
+.card h3{font-size:1.65rem;letter-spacing:-.05em;font-weight:500;margin-bottom:.7rem}
+.card p{margin-bottom:0}
+.practice{background:#e6eee5;grid-template-columns:1fr 1fr}
+.practice-img{position:relative;min-height:25rem;border-radius:1.5rem 6rem 1.5rem 1.5rem;overflow:hidden;background:#c4d1c5}
+.practice h2{margin-bottom:1.5rem}
+.patients{grid-template-columns:.8fr 1.2fr;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;display:flex;gap:1rem;justify-content:space-between;align-items:center;font-weight:550;padding:1.35rem 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary span:after{content:'+';font-size:1.5rem;font-weight:350}
+details[open] summary span:after{content:'−'}
+.faq a{text-decoration:underline}
+.contact{width:calc(100% - clamp(2rem,5vw,5rem));background:var(--ink);color:#fff;border-radius:1.6rem;padding:clamp(2rem,5vw,5rem);grid-template-columns:1.4fr 1fr}
+.contact em{color:#d7e7af}
+.light{background:var(--lime);color:var(--ink);margin-top:1.5rem}
+.light:hover{background:#f0f7d8}
+.address{padding-left:2.5rem;border-left:1px solid #86a294}
+.address .icon{margin-bottom:.65rem}
+.address address{font-size:1.3rem;font-style:normal;margin-bottom:1rem}
+.contact .textlink:hover{color:var(--lime)}
+footer{padding-block:2rem;gap:1rem}
+footer .textlink{font-size:.9rem}
+@keyframes lift{50%{transform:translateY(-4px) rotate(-7deg)}
+}
+@media(max-width:900px){.header-call{display:none}
+.hero{grid-template-columns:1.08fr 1fr}
+.seal{width:4.5rem;height:4.5rem;left:-2rem}
+.hero-copy{padding:2.5rem 1.75rem}
+.hero-art{min-height:25rem}
+.card h3{font-size:1.4rem}
+}
+@media(max-width:700px){header{position:relative;z-index:2;padding-block:1rem}
+.menu{display:grid;place-items:center;background:none;border:1px solid var(--line);border-radius:50%;width:2.8rem;height:2.8rem}
+nav{display:none;position:absolute;left:1rem;right:1rem;top:100%;background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:.5rem;box-shadow:0 .6rem 1.2rem #183d3215}
+nav.open{display:grid;gap:0}
+nav a{padding:.8rem}
+.brand b{font-size:2rem}
+.brand>.icon{width:2rem;height:2rem}
+.hero,.title-row,.practice,.patients,.contact{grid-template-columns:1fr}
+.hero{border-radius:1.4rem}
+.hero-copy{padding:2.4rem 1.45rem 1.9rem}
+.hero h1{font-size:clamp(3.75rem,11.5vw,5.2rem)}
+h1 br:nth-of-type(2){display:none}
+h1 em:last-child:before{content:' '}
+.hero-art{margin:0 .75rem .75rem;height:clamp(17rem,70vw,28rem);min-height:0;border-radius:5rem 1rem 1rem 1rem}
+.seal{bottom:auto;top:.1rem;left:.4rem}
+.cards{grid-template-columns:1fr}
+.card>.icon{margin-bottom:1rem}
+.title-row{gap:1rem}
+.practice-img{min-height:18rem}
+.patients{gap:1.8rem}
+.address{border:0;border-top:1px solid #86a294;padding:1.5rem 0 0}
+footer{align-items:start;flex-wrap:wrap}
+.actions{gap:1.2rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+}
